@@ -33,6 +33,7 @@ poc compiles through LLVM on Linux, FreeBSD, NetBSD and OpenBSD, and through its
 ## Programs
 
 => https://github.com/tkurtbond/opp opp: the Oberon pretty printer, for poc and voc (needs ArgParser; also built for VAX/VMS)
+=> https://github.com/tkurtbond/podoc podoc: a subset of pandoc that reads pandoc markdown and writes HTML, groff ms, ConTeXt, markdown and PDF (needs ArgParser, Ropes and pounicode)
 
 ### Role-playing game tools
 
