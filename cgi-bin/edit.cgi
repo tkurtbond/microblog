@@ -40,7 +40,7 @@ index-redirect
 		1 throw \ TODO: better handling of error code
 	endcase ;
 
-: string-suffix? ( c-addr1 u1 c-addr2 u2 -- f )
+: our-string-suffix? ( c-addr1 u1 c-addr2 u2 -- f )
 	dup 3 pick min  \ get check length on top
 	4 roll 4 roll + 1 -
 	3 roll 3 roll + 1 -
@@ -61,14 +61,14 @@ index-redirect
 	2dup s" cgi-bin" str= r> or >r
 	2dup s" template" str= r> or >r
 	2dup s" ." string-prefix? r> or >r
-	2dup s" .sh" string-suffix? r> or >r
-	     s" .html" string-suffix? r> or ;
+	2dup s" .sh" our-string-suffix? r> or >r
+	     s" .html" our-string-suffix? r> or ;
 
 
 1024 constant filename-buf-size
 create filename-buf filename-buf-size allot
 
-: traverse-dir ( w-dir -- )
+: our-traverse-dir ( w-dir -- )
 	." ["
 	begin
 		dup
@@ -100,7 +100,7 @@ create filename-buf filename-buf-size allot
 : render-files-data
 	s" ../" set-dir throw \ get out of cgi-bin
 	s" ." open-dir throw ( w-dir )
-	dup traverse-dir
+	dup our-traverse-dir
 	close-dir throw ;
 
 ." Content-Type: text/html" cr

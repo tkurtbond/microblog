@@ -5,16 +5,16 @@ require ./gmi.fs
 : test-gmi
 	
 	assert(
-		s" <open></close>" s" </close>" string-suffix?
+		s" <open></close>" s" </close>" our-string-suffix?
 	)
 
 	assert(
-		s" <a><b>" s" bogus" string-suffix?
+		s" <a><b>" s" bogus" our-string-suffix?
 		false =
 	)
 
 	assert(
-		s" end" s" begin-end" string-suffix?
+		s" end" s" begin-end" our-string-suffix?
 		false =
 	)
 

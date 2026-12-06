@@ -33,7 +33,7 @@ false value html:MultilineBlockquote \ subsequent blockquote entries (>) are com
 		dup i + c@ '# = if swap 1 + swap endif
 	loop drop ;
 
-: string-suffix? ( c-addr1 u1 c-addr2 u2 -- f )
+: our-string-suffix? ( c-addr1 u1 c-addr2 u2 -- f )
 	2 pick over < if \ early exit if string 2 is longer than string 1
 		drop drop drop drop
 		false exit
@@ -54,35 +54,35 @@ false value html:MultilineBlockquote \ subsequent blockquote entries (>) are com
 
 \ TODO: short circuit, array of extensions?
 : image-extension? ( c-addr u -- f )
-	2dup s" .jpg" string-suffix? >r
-	2dup s" .jpeg" string-suffix? r> or >r
-	2dup s" .png" string-suffix? r> or >r
-	2dup s" .gif" string-suffix? r> or >r
-	2dup s" .avif" string-suffix? r> or >r
-	2dup s" .bmp" string-suffix? r> or >r
-	2dup s" .svg" string-suffix? r> or >r
-	     s" .webp" string-suffix? r> or
+	2dup s" .jpg" our-string-suffix? >r
+	2dup s" .jpeg" our-string-suffix? r> or >r
+	2dup s" .png" our-string-suffix? r> or >r
+	2dup s" .gif" our-string-suffix? r> or >r
+	2dup s" .avif" our-string-suffix? r> or >r
+	2dup s" .bmp" our-string-suffix? r> or >r
+	2dup s" .svg" our-string-suffix? r> or >r
+	     s" .webp" our-string-suffix? r> or
 	;
 
 : video-extension? ( c-addr u -- f )
-	2dup s" .mp4" string-suffix? >r
-	2dup s" .m4v" string-suffix? r> or >r
-	2dup s" .ogv" string-suffix? r> or >r
-	2dup s" .mov" string-suffix? r> or >r
-	2dup s" .webm" string-suffix? r> or >r
-	     s" .mkv" string-suffix? r> or
+	2dup s" .mp4" our-string-suffix? >r
+	2dup s" .m4v" our-string-suffix? r> or >r
+	2dup s" .ogv" our-string-suffix? r> or >r
+	2dup s" .mov" our-string-suffix? r> or >r
+	2dup s" .webm" our-string-suffix? r> or >r
+	     s" .mkv" our-string-suffix? r> or
 	;
 
 : audio-extension? ( c-addr u -- f )
-	2dup s" .mp3" string-suffix? >r
-	2dup s" .aac" string-suffix? r> or >r
-	2dup s" .wav" string-suffix? r> or >r
-	2dup s" .flac" string-suffix? r> or >r
-	     s" .ogg" string-suffix? r> or
+	2dup s" .mp3" our-string-suffix? >r
+	2dup s" .aac" our-string-suffix? r> or >r
+	2dup s" .wav" our-string-suffix? r> or >r
+	2dup s" .flac" our-string-suffix? r> or >r
+	     s" .ogg" our-string-suffix? r> or
 	;
 
 : gemtext-extension? ( c-addr u -- f )
-	s" .gmi" string-suffix? ;
+	s" .gmi" our-string-suffix? ;
 
 \ === HTML Output === \
 
