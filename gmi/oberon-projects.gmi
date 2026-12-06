@@ -1,5 +1,7 @@
 # Peaseblossom and its Oberon-2 projects
 
+These projects are developed with the aid of AI.
+
 Peaseblossom is an Oberon-2 compiler, poc. The projects below are libraries and programs built with it, and a few built with Vishap Oberon (voc). They are listed in the order you would use them: each comes after everything it needs. All are on GitHub.
 
 ## The compiler
