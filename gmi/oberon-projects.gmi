@@ -10,6 +10,7 @@ Peaseblossom is an Oberon-2 compiler, poc. The projects below are libraries and 
 poc compiles through LLVM on Linux, FreeBSD, NetBSD and OpenBSD, and through its own back end for VAX/VMS 5.5-2. It compiles itself.
 
 => https://github.com/tkurtbond/peaseblossom/releases Peaseblossom releases: source, packages and the VAX/VMS kits
+=> https://github.com/tkurtbond/pocls pocls: a language server (LSP) for Oberon-2 built on poc, for editors such as Emacs (with eglot) and Neovim; written in Python
 
 ## Libraries that need only poc
 
