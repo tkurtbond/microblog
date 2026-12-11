@@ -15,7 +15,6 @@ poc compiles through LLVM on Linux, FreeBSD, NetBSD and OpenBSD, and through its
 ## Libraries that need only poc
 
 => https://github.com/tkurtbond/oberon-argparser ArgParser: command-line options and arguments (poc and voc; on VAX/VMS too, where opp compiles it from source)
-=> https://github.com/tkurtbond/oberon-ropes Ropes: ropes, strings kept as trees of pieces (poc and voc)
 => https://github.com/tkurtbond/poDateTime poDateTime: dates, times, durations and time zones (also for VAX/VMS, with VmsInstants to convert VMS times)
 => https://github.com/tkurtbond/pounicode pounicode: Unicode runes, UTF-8, character properties, case mapping and files
 => https://github.com/tkurtbond/pounix pounix: Unix services: users, files as descriptors, child processes
@@ -24,6 +23,10 @@ poc compiles through LLVM on Linux, FreeBSD, NetBSD and OpenBSD, and through its
 => https://github.com/tkurtbond/polibz polibz: a binding to zlib
 => https://github.com/tkurtbond/pofonts pofonts: reads OpenType, TrueType and CFF fonts
 => https://github.com/tkurtbond/poDB poDB: a database-independent SQL interface, with SQLite and PostgreSQL drivers
+
+## Libraries that need pounicode
+
+=> https://github.com/tkurtbond/oberon-ropes Ropes: ropes, strings kept as trees of pieces (poc and voc), and for poc a second library, RopesUtf8, for UTF-8 text in ropes, which needs pounicode
 
 ## Libraries that need poDateTime
 
