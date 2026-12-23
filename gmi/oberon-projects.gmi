@@ -46,6 +46,7 @@ poc compiles through LLVM on Linux, FreeBSD, NetBSD and OpenBSD, and through its
 => https://github.com/tkurtbond/polout polout: a port of Basser Lout 3.41, Jeffrey Kingston's document formatter, which writes PostScript, PDF and plain text and can read OpenType and TrueType fonts, with poprg2lout for program text (needs poDateTime, pounicode, pounix, polibz and pofonts)
 => https://github.com/tkurtbond/poroff poroff: a port of the Heirloom Documentation Tools: troff and nroff, the preprocessors tbl, eqn, pic, grap and refer, and postprocessors for PostScript and PDF (needs poDateTime, pounicode, pounix, polibz and pofonts)
 => https://github.com/tkurtbond/podoc podoc: a subset of pandoc that reads pandoc markdown, reStructuredText, Org, and writes HTML, groff ms, ConTeXt, markdown and PDF (needs ArgParser, Ropes and pounicode, and poroff for PDF through troff or polout for PDF through Lout)
+=> https://github.com/tkurtbond/pocls/tree/main/poclso poclso: pocls, the Oberon-2 language server above, written in Oberon-2; it is in pocls's repo (needs ArgParser, Ropes, pounix, poDateTime, pounicode and poJson)
 
 ### Role-playing game tools
 
